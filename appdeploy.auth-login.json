@@ -1,0 +1,17 @@
+{
+  "methods": [
+    "email"
+  ],
+  "headline": "FARBER FAMILY",
+  "subtitle": "כניסה למועדון באמצעות קישור אימות למייל",
+  "style": {
+    "mode": "dark",
+    "accentColor": "#d4af37",
+    "backgroundColor": "#101010",
+    "panelColor": "#161616",
+    "textColor": "#ffffff",
+    "borderRadius": 12
+  },
+  "termsUrl": "https://farber-family-i3y89p.v2.appdeploy.ai/club-terms.html",
+  "privacyUrl": "https://farber-family-i3y89p.v2.appdeploy.ai/club-privacy.html"
+}

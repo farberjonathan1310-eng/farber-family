@@ -1,0 +1,10 @@
+export const RECOVERY_KEY:string;
+export const LEGACY_KEY:string;
+export type ReceiptTarget={path:string|null;params:Record<string,string>;mode:'paid'|'test';kind:string};
+export const RELEASE_DELAY_MS:number;
+export function definiteRejection(error:unknown,target?:ReceiptTarget|null):boolean;
+export function receiptTarget(path:string,body:unknown):ReceiptTarget|null;
+export function receiptVerified(target:ReceiptTarget|null,data:unknown):boolean;
+export function responseKnown(target:ReceiptTarget|null,result:unknown):boolean;
+export type SafetyState={pending:number;interrupted:boolean;uncertain:boolean;recovery:boolean;storageOK:boolean;online:boolean;canVerify:boolean;lateInFlight:number;releaseAt:number};
+export function createWriteSafety(config:{online:()=>boolean;storage?:Pick<Storage,'getItem'|'setItem'|'removeItem'>;storageFor?:(scope:string|null)=>Pick<Storage,'getItem'|'setItem'|'removeItem'>;legacyStorage?:Pick<Storage,'getItem'|'setItem'|'removeItem'>;onChange?:(state:SafetyState)=>void;timeoutMs?:number;lock?:<T>(fn:()=>Promise<T>,scope:string|null)=>Promise<T>;now?:()=>number}):{state:()=>SafetyState;connectionChanged:()=>void;reconcile:(get:(path:string,config:{params:Record<string,string>})=>Promise<unknown>)=>Promise<boolean>;write:<T>(send:()=>T|Promise<T>,target?:ReceiptTarget|null,validate?:(result:T)=>boolean)=>Promise<T>;release:()=>boolean;setScope:(key:string|null)=>void};

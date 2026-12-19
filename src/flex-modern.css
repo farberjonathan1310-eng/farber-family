@@ -1,0 +1,87 @@
+/* FLEX only — approved Modern Line, satin titanium and champagne. */
+:is(#app,#server-management) .ff-flex-modern {
+  position:relative;display:block;width:100%;aspect-ratio:360/226;
+  min-height:0;margin:8px 0 10px;padding:0;background:none;border:0;
+  border-radius:17px;color:#e5cbaa;text-align:left;perspective:1000px;
+  font-family:Arial,sans-serif;overflow:visible;box-shadow:none;
+}
+:is(#app,#server-management) .ff-flex-face {
+  position:absolute;inset:0;overflow:hidden;border:1px solid #cbb38c;
+  border-radius:17px;background:radial-gradient(ellipse at 24% 0%,#777a7d 0%,#343638 45%,#242628 100%);
+  color:#e5cbaa;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+  transition:transform 550ms cubic-bezier(.22,.75,.25,1);
+  box-shadow:0 7px 16px #0005;
+}
+:is(#app,#server-management) .ff-flex-watermark{position:absolute;width:46%;height:76%;right:12%;top:12%;opacity:.09;pointer-events:none;color:#e5cbaa}
+:is(#app,#server-management) .ff-flex-diagonal{position:absolute;left:55%;top:-14%;height:130%;width:8%;border-right:1px solid #e5cbaa99;border-left:12px solid #e5cbaa0b;transform:skew(-19deg);pointer-events:none}
+:is(#app,#server-management) .ff-flex-left,:is(#app,#server-management) .ff-flex-right{position:absolute;top:12%;display:flex;flex-direction:column;gap:3px}
+:is(#app,#server-management) .ff-flex-left{left:6.5%}
+:is(#app,#server-management) .ff-flex-left small{font-size:clamp(8px,2.4vw,11px);letter-spacing:2px;color:inherit}
+:is(#app,#server-management) .ff-flex-left strong{font:600 clamp(31px,10vw,48px)/1.1 Arial,sans-serif;letter-spacing:2px;margin-top:9px}
+:is(#app,#server-management) .ff-flex-left span{font-size:clamp(6px,1.8vw,8px);letter-spacing:1.5px}
+:is(#app,#server-management) .ff-flex-right{right:7%;text-align:right;align-items:flex-end;max-width:44%}
+:is(#app,#server-management) .ff-flex-number{font:400 clamp(42px,13vw,61px)/1 Arial,sans-serif;font-variant-numeric:tabular-nums}
+:is(#app,#server-management) .ff-flex-right small{font-size:clamp(6px,1.7vw,8px);letter-spacing:1px;color:inherit}
+:is(#app,#server-management) .ff-flex-right svg{width:24px;height:24px;margin-top:3px}
+:is(#app,#server-management) .ff-flex-foot{position:absolute;bottom:10%;left:6.5%;right:7%;display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+:is(#app,#server-management) .ff-flex-foot small{display:block;font-size:8px;letter-spacing:1px;color:inherit}
+:is(#app,#server-management) .ff-flex-foot strong{font-size:clamp(10px,3vw,14px);letter-spacing:.6px;display:block;overflow-wrap:anywhere}
+:is(#app,#server-management) .ff-flex-name{min-width:0;max-width:64%}
+:is(#app,#server-management) .ff-flex-id{text-align:right;flex-shrink:0}
+:is(#app,#server-management) .ff-flex-back{transform:rotateY(180deg);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px}
+:is(#app,#server-management) .ff-flex-flipped .ff-flex-front{transform:rotateY(-180deg)}
+:is(#app,#server-management) .ff-flex-flipped .ff-flex-back{transform:rotateY(0)}
+:is(#app,#server-management) .ff-flex-stamps-panel,:is(#app,#server-management) .ff-flex-gift-panel{background:#211d18;border:1px solid #a78c626b;border-radius:16px;padding:14px;margin:12px 0;color:#f1e6d4}
+:is(#app,#server-management) .ff-flex-progress-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+:is(#app,#server-management) .ff-flex-progress-head small{display:block;color:#c9bba6;margin-top:4px}
+:is(#app,#server-management) .ff-flex-progress-count{font-size:27px;color:#e5cbaa;font-variant-numeric:tabular-nums}
+:is(#app,#server-management) .ff-flex-stamps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:16px 0 12px}
+:is(#app,#server-management) .ff-flex-stamp{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:#34302a;border:1px solid #78684e;color:#e5cbaa;font-size:13px}
+:is(#app,#server-management) .ff-flex-stamp:not(.ff-flex-bonus):not(.is-filled):not(.is-penalty){background:#454545;border-color:#777;color:#e5e5e5}
+:is(#app,#server-management) .ff-flex-stamp.is-filled{background:linear-gradient(135deg,#efd6af,#b99b6b);color:#21170e;border-color:#e5cbaa}
+:is(#app,#server-management) .ff-flex-stamp svg{width:49%;height:49%;margin:0;color:inherit;stroke:currentColor}
+:is(#app,#server-management) .ff-flex-stamp.is-penalty{border-color:#d99484;color:#f5b9ac;background:#432d28}
+:is(#app,#server-management) .ff-flex-stamp.is-filled svg{color:#21170e;stroke:#21170e;stroke-width:2.4}
+:is(#app,#server-management) .ff-flex-bonus{border-color:#c3a471}
+:is(#app,#server-management) .ff-flex-progress-caption{font-size:12px;color:#d6c5aa;margin:8px 0}
+:is(#app,#server-management) .ff-flex-meter{height:6px;background:#5b5b5b;border-radius:9px;overflow:hidden}
+:is(#app,#server-management) .ff-flex-meter div{height:100%;background:linear-gradient(90deg,#ad9062,#efd6ad);border-radius:9px}
+:is(#app,#server-management) .ff-flex-gift-panel{text-align:center}
+:is(#app,#server-management) .ff-flex-gift-panel.is-open{background:linear-gradient(145deg,#493820,#211d18);border-color:#d9bc88}
+:is(#app,#server-management) .ff-flex-gift-panel h3{font-size:20px;color:#e5cbaa;margin:8px 0}
+:is(#app,#server-management) .ff-flex-gift-panel p{font-size:13px;margin:7px 0;color:#ebddc7}
+:is(#app,#server-management) .ff-flex-gift-visual{position:relative;width:66px;height:66px;margin:auto;display:grid;place-items:center;background:#b99a6817;border:1px solid #b99a68;border-radius:50%;color:#e5cbaa}
+:is(#app,#server-management) .ff-flex-gift-visual svg{display:block;width:36px;height:36px;margin:0;flex:none;color:inherit;stroke:currentColor}
+:is(#app,#server-management) .ff-flex-countdown{display:flex;align-items:center;flex-direction:column;gap:4px;border-top:1px solid #a78c6244;margin-top:14px;padding-top:12px}
+:is(#app,#server-management) .ff-flex-countdown strong{font-size:40px;line-height:1.05;color:#e5cbaa;font-weight:400;font-variant-numeric:tabular-nums}
+:is(#app,#server-management) .ff-flex-countdown.is-urgent strong{color:#dba488}
+:is(#app,#server-management) .ff-flex-countdown small{color:#c9bba6;font-size:11px}
+:is(#app,#server-management) .ff-flex-countdown span{font-size:13px;color:#e5cbaa}
+:is(#app,#server-management) .ff-flex-lock-animation{display:none;position:absolute;inset:0;align-items:center;justify-content:center;border-radius:50%;background:#34291c}
+:is(#app,#server-management) .ff-flex-animate .ff-flex-lock-animation{display:flex;animation:ff-flex-unlock-out 1.25s both}
+:is(#app,#server-management) .ff-flex-animate .ff-flex-gift-visual>svg{animation:ff-flex-reveal .55s 1.05s both}
+:is(#app,#server-management) .ff-flex-animate h3,:is(#app,#server-management) .ff-flex-animate p{animation:ff-flex-reveal .5s 1.3s both}
+:is(#app,#server-management) .ff-flex-animate .ff-flex-shackle{transform-origin:10px 14px;animation:ff-flex-open-shackle .55s .3s both}
+@keyframes ff-flex-open-shackle{from{transform:rotate(0)}to{transform:translateY(-2px) rotate(-25deg)}}
+@keyframes ff-flex-unlock-out{0%,65%{opacity:1;transform:scale(1)}100%{opacity:0;transform:translateY(-8px) scale(.92);visibility:hidden}}
+@keyframes ff-flex-reveal{from{opacity:0;transform:translateY(5px) scale(.94)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  :is(#app,#server-management) .ff-flex-face{transition:none}
+  :is(#app,#server-management) .ff-flex-animate .ff-flex-lock-animation{display:none}
+  :is(#app,#server-management) .ff-flex-animate .ff-flex-gift-visual>svg,:is(#app,#server-management) .ff-flex-animate h3,:is(#app,#server-management) .ff-flex-animate p{animation:none}
+}
+
+/* The isolated owner preview lives outside #app; keep the same components responsive in its narrower container. */
+#server-management .ff-flex-qa{padding:8px;min-width:0}
+#server-management .ff-flex-qa-stage{padding:8px;min-width:0;max-width:100%;overflow:hidden;container-type:inline-size}
+#server-management .ff-flex-qa-stage .ff-flex-modern{overflow:hidden}
+#server-management .ff-flex-qa-stage .ff-flex-left small{font-size:clamp(7px,2.9cqw,11px);letter-spacing:1.3px}
+#server-management .ff-flex-qa-stage .ff-flex-left strong{font-size:clamp(22px,11cqw,48px)}
+#server-management .ff-flex-qa-stage .ff-flex-left span{font-size:clamp(5px,2.1cqw,8px);letter-spacing:1px}
+#server-management .ff-flex-qa-stage .ff-flex-number{font-size:clamp(30px,15cqw,61px)}
+#server-management .ff-flex-qa-stage .ff-flex-right small{font-size:clamp(5px,2.2cqw,8px);letter-spacing:.5px}
+#server-management .ff-flex-qa-stage .ff-flex-foot small{font-size:clamp(5px,2.5cqw,8px);letter-spacing:.5px}
+#server-management .ff-flex-qa-stage .ff-flex-foot strong{font-size:clamp(8px,3.4cqw,14px)}
+#server-management .ff-flex-qa-stage .ff-flex-stamps-panel,#server-management .ff-flex-qa-stage .ff-flex-gift-panel{padding:10px}
+#server-management .ff-flex-qa-stage .ff-flex-stamps{gap:4px}
+#server-management .ff-flex-qa-stage .ff-flex-gift-panel h3{color:#e5cbaa}

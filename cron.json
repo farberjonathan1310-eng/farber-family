@@ -1,0 +1,38 @@
+[
+  {
+    "name": "test-backup-cycle",
+    "cron": "*/5 * * * *",
+    "handler": "testBackupAndProofCycle",
+    "timezone": "Asia/Jerusalem"
+  },
+  {
+    "name": "membership-billing-test",
+    "cron": "*/15 * * * *",
+    "handler": "testBillingAndProofCycle",
+    "timezone": "Asia/Jerusalem"
+  },
+  {
+    "name": "isolated-billing-qa-v1",
+    "cron": "*/5 * * * *",
+    "handler": "isolatedTestQACycle",
+    "timezone": "Asia/Jerusalem"
+  },
+  {
+    "name": "isolated-paid-operations-qa-v1",
+    "cron": "*/5 * * * *",
+    "handler": "isolatedPaidOperationsQACycle",
+    "timezone": "Asia/Jerusalem"
+  },
+  {
+    "name": "paid-recovery-daily-v1",
+    "cron": "*/5 * * * *",
+    "handler": "paidDailyRecoveryCycle",
+    "timezone": "Asia/Jerusalem"
+  },
+  {
+    "name": "paid-service-notices-v1",
+    "cron": "*/5 * * * *",
+    "handler": "paidServiceNoticeCycle",
+    "timezone": "Asia/Jerusalem"
+  }
+]
